@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zetú - Bowls e Wraps | Simples, Prático e Saudável</title>
+    <meta name="description"
+        content="Zetú: Alimentação funcional, prática e equilibrada. Monte seu bowl, wrap ou salada em Campinas.">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="container nav-wrapper">
+            <a href="#" class="logo" data-nav="home" style="display: flex; align-items: center;"><img
+                    src="img/zetuazulsemfundo.png" alt="Zetú"
+                    style="max-height: 48px; width: auto; display: block;"></a>
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#" data-nav="home">Home</a></li>
+                    <li><a href="#" data-nav="sobre">Quem Somos</a></li>
+                    <li><a href="https://heyzine.com/flip-book/43f30513f6.htmllinktree#page/1"
+                            target="_blank">Cardápio</a></li>
+                    <li><a href="#" data-nav="nutricao">Tabelas Nutricionais</a></li>
+                    <li><a href="#" data-nav="franqueado">Seja um Franqueado</a></li>
+                    <li><a href="pedir.html" class="btn btn-accent" id="btn-pedir">Pedir Agora</a></li>
+                </ul>
+            </nav>
+
+            <button class="burger-btn" aria-label="Abrir menu" id="burger-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Infinite Scroll Ticker Banner (TOP) -->
+    <div class="ticker-wrap absolute-top">
+        <div class="ticker-track">
+            <!-- First Set -->
+            <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+            <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+            <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+            <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+            <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+            <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+            <!-- Second Set (Duplicate for seamless loop) -->
+            <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+            <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+            <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+            <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+            <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+            <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+        </div>
+    </div>
+
+    <!-- HOME SECTION -->
+    <main id="section-home" class="page-section">
+        <section class="hero container">
+            <div class="hero-content" data-reveal>
+                <h1>Conheça o <span style="color: var(--color-accent)">Zetú</span></h1>
+                <p>Uma escolha prática, fresca e pensada para somar na sua saúde no dia a dia.</p>
+                <div class="hero-btns">
+                    <button class="btn btn-primary" data-nav="sobre">Saiba Mais</button>
+                    <a href="pedir.html" class="btn btn-accent" id="btn-pedir-hero">Faça seu Pedido</a>
+                </div>
+            </div>
+            <div class="hero-image" data-reveal>
+                <img src="img/1.jpg" alt="Healthy Mediterranean Bowl">
+            </div>
+        </section>
+
+        <!-- Using an inline style to reduce the bottom gap so the banner sits closer to the content -->
+        <section class="container section-padding" style="padding-bottom: 3rem;">
+            <div class="alt-section" data-reveal>
+                <div class="alt-image">
+                    <img src="img/2.jpg" alt="Zetu Wrap">
+                </div>
+                <div class="alt-text">
+                    <p>Com ingredientes selecionados, preparos leves e a liberdade de montar seu bowl, wrap ou salada do
+                        seu jeito, a proposta é equilibrar sabor, nutrição e praticidade em uma rotina cada vez mais
+                        dinâmica.</p>
+                </div>
+            </div>
+
+            <div class="alt-section reverse" data-reveal>
+                <div class="alt-image">
+                    <img src="img/3.jpg" alt="Healthy Lifestyle">
+                </div>
+                <div class="alt-text">
+                    <p>Mais do que uma refeição, é uma forma de cuidar do corpo com consciência - ajudando na ingestão
+                        de proteína, na energia ao longo do dia e no bem-estar, sem abrir mão de um momento de pausa e
+                        prazer.</p>
+                </div>
+            </div>
+
+            <div class="alt-section" data-reveal>
+                <div class="alt-image">
+                    <img src="img/4.jpg" alt="Zetu Interior">
+                </div>
+                <div class="alt-text">
+                    <p>O nome vem de "zesti", do grego, que representa calor e hospitalidade, unido ao "tu" reforçando a
+                        ideia de algo feito para você.</p>
+                    <p>A inspiração vem da leveza da cultura mediterrânea, mas adaptada ao estilo de vida atual: rápido,
+                        funcional e saudável.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Infinite Scroll Ticker Banner (MIDDLE) -->
+        <div class="ticker-wrap">
+            <div class="ticker-track">
+                <!-- First Set -->
+                <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+                <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+                <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+                <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+                <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+                <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+                <!-- Second Set (Duplicate for seamless loop) -->
+                <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+                <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+                <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+                <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+                <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+                <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+            </div>
+        </div>
+
+        <!-- Instagram Widget Section -->
+        <section class="insta-section section-padding" style="background-color: var(--color-beige);">
+            <div class="container" style="text-align: center;" data-reveal>
+                <h2 class="title-lg" style="margin-bottom: 3rem;">Acompanhe o <span
+                        style="color: var(--color-accent)">@zetubr</span>
+                </h2>
+
+                <!-- Elfsight Instagram Feed -->
+                <script src="https://elfsightcdn.com/platform.js" async></script>
+                <div class="elfsight-app-5ccff39d-c836-45d2-95d2-e2a5c8b747fb" data-elfsight-app-lazy></div>
+
+                <!-- Backup button just in case -->
+                <div style="text-align: center; margin-top: 2rem;">
+                    <a href="https://www.instagram.com/zetubr/" target="_blank" class="btn btn-primary"
+                        style="display: inline-flex; align-items: center; gap: 10px;">
+                        <i class="fab fa-instagram"></i> Ver Perfil no App
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- QUEM SOMOS SECTION -->
+    <main id="section-sobre" class="page-section" style="display: none;">
+        <section class="container section-padding" style="padding-bottom: 3rem;">
+            <h1 style="text-align: center; margin-bottom: 4rem;">Quem <span
+                    style="color: var(--color-accent)">Somos</span></h1>
+
+            <div class="alt-section" data-reveal>
+                <div class="alt-image">
+                    <img src="img/5.jpg" alt="Lifestyle">
+                </div>
+                <div class="alt-text">
+                    <p>No Zetú, alimentação saudável não é apenas uma escolha, é parte de um estilo de vida. Mais do que
+                        um bowl ou um wrap, entregamos uma forma prática e equilibrada de se alimentar no dia a dia.</p>
+                </div>
+            </div>
+
+            <div class="alt-section reverse" data-reveal>
+                <div class="alt-image">
+                    <img src="img/7.jpg" alt="Bowl">
+                </div>
+                <div class="alt-text">
+                    <p>Com uma curadoria cuidadosa de ingredientes, incentivamos você a montar sua refeição do seu
+                        jeito, combinando bases, proteínas, molhos funcionais e crunches.</p>
+                </div>
+            </div>
+
+            <div class="alt-section" data-reveal>
+                <div class="alt-image">
+                    <img src="img/2.jpg" alt="History">
+                </div>
+                <div class="alt-text">
+                    <p>Nascemos em Campinas, dentro de um contexto de pessoas que vivem o lifestyle saudável na prática,
+                        conectando performance, estética e bem-estar.</p>
+                </div>
+            </div>
+
+            <div style="max-width: 800px; margin: 4rem auto; text-align: center;" data-reveal>
+                <p>O cardápio foi estruturado com foco em diferenciais claros: alto teor de proteína, ingredientes
+                    frescos, preparos majoritariamente assados, opções veganas e molhos com proteína e colágeno.</p>
+                <h2 style="margin-top: 2rem;">Coma com propósito.</h2>
+            </div>
+        </section>
+
+        <!-- Infinite Scroll Ticker Banner (REVIEWS) -->
+        <div class="ticker-wrap">
+            <div class="ticker-track">
+                <!-- First Set -->
+                <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+                <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+                <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+                <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+                <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+                <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+                <!-- Second Set (Duplicate for seamless loop) -->
+                <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+                <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+                <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+                <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+                <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+                <span>Coma com propósito</span><span class="ticker-dot">&bull;</span>
+            </div>
+        </div>
+
+        <section class="container section-padding" style="padding-top: 4rem;">
+            <h2 class="title-lg" style="text-align: center; margin-bottom: 3rem;">O que dizem sobre nós</h2>
+            <div class="reviews-grid">
+                <div class="review-card" data-reveal>
+                    <div class="review-img"><img src="img/bernardo.jpg" alt="Bernardo"></div>
+                    <h3>Bernardo Stocco</h3>
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Virou parte da minha rotina. Consigo comer bem, com bastante proteína e ainda de forma leve. Os
+                        molhos fazem muita diferença."</p>
+                    <a href="https://www.instagram.com/obernardostocco/" target="_blank"
+                        style="color: var(--color-secondary); font-size: 0.85rem; font-weight: 500;">
+                        @obernardostocco</a>
+                </div>
+                <div class="review-card" data-reveal>
+                    <div class="review-img"><img src="img/leticia.jpg" alt="Leticia"></div>
+                    <h3>Letícia Ishikawa</h3>
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Gostei muito da proposta. Dá pra montar do jeito que eu quero e sair com uma refeição completa.
+                        Além de saudável, é gostoso de verdade."</p>
+                    <a href="https://www.instagram.com/leishikawavilela/" target="_blank"
+                        style="color: var(--color-secondary); font-size: 0.85rem; font-weight: 500;">
+                        @leishikawavilela</a>
+                </div>
+                <div class="review-card" data-reveal>
+                    <div class="review-img"><img src="img/caiuxo.jpg" alt="Caiuxo"></div>
+                    <h3>Caiuxo</h3>
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Pra quem treina ou tenta manter uma rotina mais equilibrada, é perfeito. Já senti diferença na
+                        saciedade durante o dia."</p>
+                    <a href="https://www.instagram.com/caiiuxo/" target="_blank"
+                        style="color: var(--color-secondary); font-size: 0.85rem; font-weight: 500;">
+                        @caiiuxo</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- NUTRIÇÃO SECTION -->
+    <main id="section-nutricao" class="page-section" style="display: none;">
+        <section class="container section-padding">
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <h1>Tabelas <span style="color: var(--color-accent)">Nutricionais</span></h1>
+                <p>Nossos pratos são pensados para performance e saúde.</p>
+            </div>
+            <div style="background: var(--color-beige); padding: 4rem; border-radius: 30px; text-align: center;"
+                data-reveal>
+                <p>As tabelas nutricionais detalhadas estarão disponíveis em breve!</p>
+                <i class="fas fa-carrot" style="font-size: 3rem; color: var(--color-natural); margin-top: 2rem;"></i>
+            </div>
+        </section>
+    </main>
+
+    <!-- FRANQUEADO SECTION -->
+    <main id="section-franqueado" class="page-section" style="display: none;">
+        <section class="container section-padding">
+            <div style="text-align: center; margin-bottom: 4rem;" data-reveal>
+                <h1>Seja um <span style="color: var(--color-accent)">Franqueado</span></h1>
+                <p>Abra uma unidade e faça parte de uma marca que cresce com propósito</p>
+            </div>
+
+            <div class="alt-section" data-reveal style="align-items: flex-start;">
+                <!-- Vertical Video Left -->
+                <div style="flex: 0.8; max-width: 350px; aspect-ratio: 9/16; background: #eee; border-radius: 30px; display: flex; align-items: center; justify-content: center; overflow: hidden; position: relative; box-shadow: var(--shadow-medium);"
+                    class="vid-container">
+                    <video autoplay muted loop playsinline style="width: 100%; height: 100%; object-fit: cover;">
+                        <source src="" type="video/mp4">
+                    </video>
+                    <div style="position: absolute; text-align: center; pointer-events: none;">
+                        <i class="fas fa-play-circle"
+                            style="font-size: 3rem; color: var(--color-white); opacity: 0.8;"></i>
+                    </div>
+                </div>
+
+                <!-- Info Right -->
+                <div class="alt-text" style="padding-top: 2rem;">
+                    <h2 style="font-size: 3rem; margin-bottom: 2rem;">Por que investir no <span
+                            style="color: var(--color-accent)">Zetú</span></h2>
+                    <ul style="margin-top: 1.5rem; display: flex; flex-direction: column; gap: 1.2rem;">
+                        <li style="display: flex; gap: 1rem; align-items: flex-start;"><i class="fas fa-check-circle"
+                                style="color: var(--color-natural); margin-top: 5px;"></i> <span>Modelo de operação
+                                simples e eficiente</span></li>
+                        <li style="display: flex; gap: 1rem; align-items: flex-start;"><i class="fas fa-check-circle"
+                                style="color: var(--color-natural); margin-top: 5px;"></i> <span>Alto giro e consumo
+                                recorrente</span></li>
+                        <li style="display: flex; gap: 1rem; align-items: flex-start;"><i class="fas fa-check-circle"
+                                style="color: var(--color-natural); margin-top: 5px;"></i> <span>Forte apelo de
+                                saudabilidade e lifestyle</span></li>
+                        <li style="display: flex; gap: 1rem; align-items: flex-start;"><i class="fas fa-check-circle"
+                                style="color: var(--color-natural); margin-top: 5px;"></i> <span>Cardápio estratégico
+                                com alto valor percebido</span></li>
+                        <li style="display: flex; gap: 1rem; align-items: flex-start;"><i class="fas fa-check-circle"
+                                style="color: var(--color-natural); margin-top: 5px;"></i> <span>Diferenciais claros:
+                                proteína, colágeno, funcionalidade</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Scroll CTA Button -->
+            <div style="text-align: center; margin: 4rem 0 8rem;" data-reveal>
+                <button class="btn btn-primary" id="btn-scroll-form"
+                    style="padding: 1.5rem 4rem; font-size: 1.1rem;">Seja um franqueado</button>
+            </div>
+
+            <div class="alt-section reverse" data-reveal>
+                <div class="alt-text">
+                    <h2>Nosso diferencial</h2>
+                    <p>O Zetú se posiciona além do “saudável tradicional”. Trabalhamos com molhos proteicos, opções com
+                        colágeno e foco em performance nutricional.</p>
+                </div>
+                <div class="alt-image">
+                    <img src="img/1.jpg" alt="Diferencial">
+                </div>
+            </div>
+
+            <!-- Form Section Overhaul -->
+            <div class="section-padding"
+                style="background: var(--color-beige); border-radius: 60px; padding: 4rem 2rem;" data-reveal>
+                <div id="form-contato" style="max-width: 800px; margin: 0 auto;">
+                    <div style="text-align: center; margin-bottom: 3.5rem;">
+                        <h2 style="font-size: 3rem; margin-bottom: 1rem;">Tenho Interesse</h2>
+                        <p style="color: rgba(29, 50, 88, 0.6); max-width: 500px; margin: 0 auto;">Preencha seus dados e
+                            nossa equipe de expansão entrará em contato com você em breve.</p>
+                    </div>
+
+                        <form id="franq-form" action="https://api.web3forms.com/submit" method="POST">
+                            <!-- Chave de Acesso do Cliente -->
+                            <input type="hidden" name="access_key" value="12ec8679-8bf8-4875-a78a-c8da7c12cdc5">
+                        <input type="hidden" name="subject" value="🔥 Novo Interesse de Franquia - Site Zetú">
+                        <input type="hidden" name="from_name" value="Sistema Zetú Bowls">
+
+                        <!-- Proteção simples contra bots (Melhor prática do Web3Forms) -->
+                        <input type="checkbox" name="botcheck" style="display: none;">
+
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;" class="grid-2">
+                            <div class="form-group">
+                                <input type="text" name="Nome" placeholder="Nome Completo" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" name="WhatsApp" placeholder="Telefone / WhatsApp" required>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 1.5rem;">
+                            <input type="email" name="Email" placeholder="E-mail" required>
+                        </div>
+
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 1.5rem;"
+                            class="grid-2">
+                            <div class="form-group">
+                                <input type="text" name="Cidade" placeholder="Cidade de Interesse" required>
+                            </div>
+                            <div class="form-group">
+                                <select name="Investimento" required>
+                                    <option value="" disabled selected>Capacidade de Investimento</option>
+                                    <option value="150k-250k">R$ 150k - R$ 250k</option>
+                                    <option value="250k-400k">R$ 250k - R$ 400k</option>
+                                    <option value="400k+">Acima de R$ 400k</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div id="form-feedback" style="display: none; text-align: center; color: var(--color-natural); font-weight: 600; margin-top: 2rem; padding: 1rem; background: rgba(76, 85, 40, 0.1); border-radius: 10px;">
+                            <i class="fas fa-check-circle" style="margin-right: 0.5rem;"></i> Obrigado! Seu interesse foi enviado e logo nossa equipe fará contato.
+                        </div>
+                        <div id="form-error" style="display: none; text-align: center; color: var(--color-accent); font-weight: 600; margin-top: 2rem; padding: 1rem; background: rgba(222, 109, 84, 0.1); border-radius: 10px;">
+                            <i class="fas fa-exclamation-circle" style="margin-right: 0.5rem;"></i> Ops! Tivemos um problema. Verifique sua conexão.
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 2rem;">Enviar Interesse Agora</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Column 1: Brand -->
+                <div class="footer-col">
+                    <a href="#" class="logo" data-nav="home" style="display: block; margin-bottom: 1.5rem;"><img
+                            src="img/zetubrancosemfundo.png" alt="Zetú"
+                            style="max-height: 48px; width: auto; display: block;"></a>
+                    <p style="max-width: 320px; line-height: 1.8;">
+                        Equilibrando sabor, nutrição e praticidade. Uma experiência mediterrânea feita para o seu dia a
+                        dia.
+                    </p>
+                    <div class="footer-social-links">
+                        <a href="https://www.instagram.com/zetubr/" target="_blank" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Column 2: Onde Estamos -->
+                <div class="footer-col">
+                    <h3>Onde Estamos</h3>
+                    <ul class="contact-info" style="display: flex; flex-direction: column; gap: 1.5rem;">
+                        <li style="display: flex; gap: 12px; align-items: flex-start;">
+                            <i class="fas fa-map-marker-alt"
+                                style="color: var(--color-accent); font-size: 1.2rem; margin-top: 3px;"></i>
+                            <span style="opacity: 0.8; font-size: 0.95rem; line-height: 1.6;">
+                                R. Cel. Quirino, 1651<br>
+                                Cambuí, Campinas - SP<br>
+                                13025-002
+                            </span>
+                        </li>
+                        <li style="display: flex; gap: 12px; align-items: flex-start;">
+                            <i class="far fa-clock"
+                                style="color: var(--color-accent); font-size: 1.2rem; margin-top: 3px;"></i>
+                            <span style="opacity: 0.8; font-size: 0.95rem; line-height: 1.6;">
+                                Seg a Sáb: 11:00 às 22:00<br>
+                                Dom: 11:00 às 21:00
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Navigation -->
+                <div class="footer-col">
+                    <h3>Explore</h3>
+                    <ul>
+                        <li><a href="#" data-nav="home">Home</a></li>
+                        <li><a href="#" data-nav="sobre">Quem Somos</a></li>
+                        <li><a href="https://heyzine.com/flip-book/43f30513f6.htmllinktree#page/1"
+                                target="_blank">Cardápio</a></li>
+                        <li><a href="#" data-nav="nutricao">Nutrição</a></li>
+                        <li><a href="#" data-nav="franqueado">Franquias</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Action & Feedback -->
+                <div class="footer-col">
+                    <h3>Atendimento</h3>
+                    <p style="margin-bottom: 2rem; opacity: 0.7;">Faça seu pedido agora ou nos conte sua experiência.
+                    </p>
+                    <div style="display: flex; flex-direction: column; gap: 1rem;">
+                        <a href="pedir.html" class="btn btn-accent" id="btn-pedir-footer"
+                            style="width: 100%; border-radius: 20px; display: inline-flex; align-items: center; justify-content: center;">
+                            <i class="fas fa-shopping-bag" style="margin-right: 10px;"></i> Peça Agora
+                        </a>
+                        <a href="https://www.google.com/search?q=zetu+bowla+e+wraps&oq=zetu+bowla+e+wraps+&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTILCAEQABgKGA0YgAQyBwgCEAAY7wUyBwgDEAAY7wUyBwgEEAAY7wUyBwgFEAAY7wUyBwgGEAAY7wXSAQg2MDA2ajBqN6gCCLACAfEFcvoYl9-7JA4&sourceid=chrome&ie=UTF-8#lrd=0x94c8cfd067bdbe73:0xb567564c7fc27e03,3"
+                            target="_blank" class="btn-footer-review" style="width: 100%; justify-content: center;">
+                            <i class="fab fa-google"></i> Avalie no Google
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Zetú Bowls e Wraps. Todos os direitos reservados.</p>
+                <p>Feito com propósito.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script type="module" src="/main.js"></script>
+</body>
+
+</html>
